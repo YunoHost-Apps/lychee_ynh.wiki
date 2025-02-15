@@ -3,4 +3,4 @@
 Here, you can find : 
 * The [changelog](https://github.com/YunoHost-Apps/lychee_ynh/wiki/Changelog) for important PRs
 * Some guides related to the lychee package
-* Todo list
+* [Todo list](https://github.com/YunoHost-Apps/lychee_ynh/wiki/ToDo)
